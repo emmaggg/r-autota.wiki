@@ -1,5 +1,5 @@
 # Auto TA: Contextual Coding Assistance for Novice Data Scientists
-My role: UX researcher & learning experience designer (and implemented some features!)
+My role: UX researcher, learning experience designer, and author (and implemented some features!)
 
 [AutoTA Demo Video](https://youtu.be/sR_xMENc4mM)
 ## Abstract
